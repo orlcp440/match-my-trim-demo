@@ -1,0 +1,62 @@
+{
+  "files": {
+    "assets/html2canvas-BeLUuoyx.js": {
+      "bytes": 199222,
+      "sha256": "e9ce640d4330fee919895daa8e3f2a17ee6830f93354b24b1cd6b78a59dd1a29"
+    },
+    "assets/index-CVABNEL6.css": {
+      "bytes": 8894,
+      "sha256": "ffac15a8698c457d42921ae12b30b5ac415c09cad07b0c1e1640fa703c5d2d83"
+    },
+    "assets/index-DbBRJFhn.js": {
+      "bytes": 667147,
+      "sha256": "cabfbf306add74f44f0e4ab91afc6adc03c91afc2457ecb3c872c1f84f680a1c"
+    },
+    "assets/index.es-DEVdTvRs.js": {
+      "bytes": 151266,
+      "sha256": "2adc99674a1986f100e6a14dd52ad60e5b16e16b49d5434b00e50bb66bb324de"
+    },
+    "assets/purify.es-BQJV6A36.js": {
+      "bytes": 30013,
+      "sha256": "a30f30f0883b4933296bcaba69293b2c628258d4ec8f242f8cd59e0d6bbda010"
+    },
+    "index.html": {
+      "bytes": 416,
+      "sha256": "217809444b4450b866e38b4392d5125d5e0961dc6e31be04ef4df5d9db2228f4"
+    },
+    "shops/alder/alder-2026-12-01-r1.json": {
+      "bytes": 6318,
+      "sha256": "f818d66640c455c4d83e49a11394b86c9d060dbe0023e9135c6e1369da71256b"
+    },
+    "shops/alder/examples/clean.png": {
+      "bytes": 1381,
+      "sha256": "f073e4cd794ec42870a3a0332427fd00e2bd906f41c3c0ca0d1b5b2fa569d069"
+    },
+    "shops/reed/ca1-2026-12-01-r1.json": {
+      "bytes": 103562,
+      "sha256": "26fc4b8d19842ebb6306f37f6626f68b49974e1cff809ccd20bdbb83b962f03e"
+    },
+    "shops/reed/examples/clean.png": {
+      "bytes": 117555,
+      "sha256": "99efd1a1596e1da9685c05df715f2ec39d73741ab8539538dd3e4f77b08f49b4"
+    },
+    "shops/reed/examples/compare.png": {
+      "bytes": 111033,
+      "sha256": "74371b93b501b2ee9a027887a1f56277b093d74084f22d5723f0d4989cc06dab"
+    },
+    "shops/reed/examples/review.png": {
+      "bytes": 1964,
+      "sha256": "d7018a978609b1e0737677a021511fc240348cacd2bf096cb1953213065fd744"
+    },
+    "third-party-notices.txt": {
+      "bytes": 56517,
+      "sha256": "716d6e3a67b8c6c2bc3e3c487bfc0306198bc80e471fb88fb76cfa6d0fc9f0bf"
+    }
+  },
+  "release": "1.0.0-rc.3",
+  "reviewQuery": "?shop=reed&catalog=ca1-2026-12-01-r1",
+  "shops": {
+    "alder": "alder-2026-12-01-r1",
+    "reed": "ca1-2026-12-01-r1"
+  }
+}
