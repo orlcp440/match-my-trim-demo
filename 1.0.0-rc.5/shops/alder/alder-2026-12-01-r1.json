@@ -1,0 +1,321 @@
+{
+  "count": 2,
+  "preprocessingVersion": "physical-outline-mm/1",
+  "records": [
+    {
+      "catalogVersion": "alder-2026-12-01-r1",
+      "category": "Metric casings",
+      "dimensions": {
+        "thickness": {
+          "kind": "exact",
+          "raw": "18",
+          "unit": "mm",
+          "value": [
+            18,
+            1
+          ]
+        },
+        "width": {
+          "kind": "exact",
+          "raw": "60",
+          "unit": "mm",
+          "value": [
+            60,
+            1
+          ]
+        }
+      },
+      "geometry": {
+        "anchors": [
+          [
+            0,
+            0
+          ],
+          [
+            60,
+            0
+          ]
+        ],
+        "convention": "x across width, y above mounting datum",
+        "face": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          0
+        ],
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            12,
+            0
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            43,
+            1
+          ],
+          [
+            45,
+            0
+          ],
+          [
+            60,
+            0
+          ],
+          [
+            60,
+            16
+          ],
+          [
+            57,
+            18
+          ],
+          [
+            51,
+            18
+          ],
+          [
+            47,
+            11
+          ],
+          [
+            37,
+            11
+          ],
+          [
+            35,
+            15
+          ],
+          [
+            24,
+            15
+          ],
+          [
+            18,
+            7
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "sha256": "544db8b58f9bd70b8b9b2ba1913d7833b6eea4bb2cf5cbefcb68709af305a779",
+        "thickness_residual_mm": 0,
+        "units": "mm"
+      },
+      "id": "RM 327",
+      "key": "alder/millwork/RM 327",
+      "printedDimensions": "18 x 60",
+      "rawId": "RM 327",
+      "review": {
+        "date": "2026-12-01",
+        "id": "RM 327",
+        "note": "Original fictional test drawing",
+        "reviewer": "Codex (fixture author)",
+        "revision": "b04a7df7422d09a3cb6d855a842c033b29f6bf8d6e54128ec015356b9e8609bd",
+        "status": "approved"
+      },
+      "revision": "b04a7df7422d09a3cb6d855a842c033b29f6bf8d6e54128ec015356b9e8609bd",
+      "schemaVersion": 1,
+      "shopId": "alder",
+      "sources": [
+        {
+          "file": "Alder sample sheet",
+          "printedPage": "A1",
+          "retrieved": "2026-12-01",
+          "sha256": "f192928fb4bded515590277f97f083905f2df82fdd1ae5db46fcba7106a575a2"
+        }
+      ],
+      "wmSeries": false
+    },
+    {
+      "catalogVersion": "alder-2026-12-01-r1",
+      "category": "Metric casings",
+      "dimensions": {
+        "thickness": {
+          "kind": "exact",
+          "raw": "18",
+          "unit": "mm",
+          "value": [
+            18,
+            1
+          ]
+        },
+        "width": {
+          "kind": "exact",
+          "raw": "60",
+          "unit": "mm",
+          "value": [
+            60,
+            1
+          ]
+        }
+      },
+      "geometry": {
+        "anchors": [
+          [
+            0,
+            0
+          ],
+          [
+            60,
+            0
+          ]
+        ],
+        "convention": "x across width, y above mounting datum",
+        "face": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          0
+        ],
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            11,
+            0
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            44,
+            1
+          ],
+          [
+            45,
+            0
+          ],
+          [
+            60,
+            0
+          ],
+          [
+            60,
+            18
+          ],
+          [
+            52,
+            18
+          ],
+          [
+            48,
+            16
+          ],
+          [
+            43,
+            9
+          ],
+          [
+            36,
+            5
+          ],
+          [
+            22,
+            5
+          ],
+          [
+            12,
+            8
+          ],
+          [
+            4,
+            12
+          ],
+          [
+            0,
+            12
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "sha256": "f74e01597900e5db0d7325fc73e445e51a5918e94edecc5b8dc1afba08b18c54",
+        "thickness_residual_mm": 0,
+        "units": "mm"
+      },
+      "id": "AW 40",
+      "key": "alder/millwork/AW 40",
+      "printedDimensions": "18 x 60",
+      "rawId": "AW 40",
+      "review": {
+        "date": "2026-12-01",
+        "id": "AW 40",
+        "note": "Original fictional test drawing",
+        "reviewer": "Codex (fixture author)",
+        "revision": "6fa10448011df6b88500d925637c8c17a2cb1e928f9bb56280ab3d1ad4cbd8cd",
+        "status": "approved"
+      },
+      "revision": "6fa10448011df6b88500d925637c8c17a2cb1e928f9bb56280ab3d1ad4cbd8cd",
+      "schemaVersion": 1,
+      "shopId": "alder",
+      "sources": [
+        {
+          "file": "Alder sample sheet",
+          "printedPage": "A1",
+          "retrieved": "2026-12-01",
+          "sha256": "f0aa98f827aa78f9164ea9f2d29949be42a0ea21d607f57c02e0c8d905b089b5"
+        }
+      ],
+      "wmSeries": false
+    }
+  ],
+  "schemaVersion": 1,
+  "shop": {
+    "accent": "#37598b",
+    "attribution": "Original fictional Alder Works demonstration drawings",
+    "audience": "Demo fixture",
+    "category": "Metric casings",
+    "family": "millwork",
+    "id": "alder",
+    "inquiry": "Give this packet to the Alder Works counter team for a reference check.",
+    "locale": "en-GB",
+    "name": "Alder Works",
+    "owner": "Match My Trim demo",
+    "sourcePage": "Alder sample sheet A1",
+    "unit": "mm",
+    "window": {
+      "label": "\u00b10.79375 mm per dimension",
+      "unit": "mm",
+      "value": [
+        127,
+        160
+      ]
+    }
+  },
+  "version": "alder-2026-12-01-r1"
+}
